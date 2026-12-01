@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: .01em;
+      }
+
+      .cls-2 {
+        font-family: Gilroy-ExtraBold, 'KGTWT U+ Gilroy';
+        font-size: 57.34px;
+      }
+
+      .cls-2, .cls-3 {
+        font-weight: 700;
+      }
+
+      .cls-4 {
+        clip-path: url(#clippath-4);
+      }
+
+      .cls-5 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-7 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-8 {
+        letter-spacing: 0em;
+      }
+
+      .cls-9 {
+        letter-spacing: 0em;
+      }
+
+      .cls-10 {
+        letter-spacing: 0em;
+      }
+
+      .cls-11 {
+        letter-spacing: .02em;
+      }
+
+      .cls-12 {
+        letter-spacing: 0em;
+      }
+
+      .cls-13 {
+        fill: none;
+        stroke: #a31e27;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-3 {
+        font-family: Oswald-Bold, GCIQBR+Oswald-Bold;
+        font-size: 63.15px;
+      }
+
+      .cls-14 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-15 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-16 {
+        clip-path: url(#clippath-5);
+      }
+
+      .cls-17 {
+        letter-spacing: 0em;
+      }
+
+      .cls-18 {
+        clip-path: url(#clippath-3);
+      }
+
+      .cls-19 {
+        letter-spacing: 0em;
+      }
+
+      .cls-20 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-21 {
+        letter-spacing: 0em;
+      }
+
+      .cls-22 {
+        letter-spacing: 0em;
+      }
+
+      .cls-23 {
+        letter-spacing: 0em;
+      }
+
+      .cls-24 {
+        font-family: Gilroy-Medium, 'Gilroy Medium';
+        font-size: 40px;
+        font-weight: 500;
+      }
+
+      .cls-25 {
+        letter-spacing: 0em;
+      }
+
+      .cls-26 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-27 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-28 {
+        letter-spacing: 0em;
+      }
+
+      .cls-29 {
+        clip-path: url(#clippath-2);
+      }
+
+      .cls-30 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-31 {
+        letter-spacing: 0em;
+      }
+
+      .cls-32 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <path class="cls-13" d="M1430.15,959.41h244.06c1.8,0,3.48.91,4.47,2.42.99,1.51,1.14,3.41.42,5.06l-198.4,452.32c-1.99,4.55-6.49,7.48-11.45,7.48h-244.06c-1.8,0-3.48-.91-4.47-2.42-.99-1.51-1.14-3.41-.42-5.06l198.4-452.32c1.99-4.55,6.49-7.48,11.45-7.48Z"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="cls-13" x="1219.51" y="958.59" width="461.1" height="468.95"/>
+    </clipPath>
+    <clipPath id="clippath-2">
+      <path class="cls-13" d="M1210.45,698.43h244.06c1.8,0,3.48.91,4.47,2.42.99,1.51,1.14,3.41.42,5.06l-198.4,452.32c-1.99,4.55-6.49,7.48-11.45,7.48h-244.06c-1.8,0-3.48-.91-4.47-2.42-.99-1.51-1.14-3.41-.42-5.06l198.4-452.32c1.99-4.55,6.49-7.48,11.45-7.48Z"/>
+    </clipPath>
+    <clipPath id="clippath-3">
+      <rect class="cls-13" x="999.86" y="697.96" width="461.1" height="468.08"/>
+    </clipPath>
+    <clipPath id="clippath-4">
+      <path class="cls-13" d="M1598.7,574.24h236.61c1.8,0,3.48.91,4.47,2.42.99,1.51,1.14,3.41.42,5.06l-134.27,306.11c-1.99,4.55-6.49,7.48-11.45,7.48h-236.61c-1.8,0-3.48-.91-4.47-2.42-.99-1.51-1.14-3.41-.42-5.06l134.27-306.11c1.99-4.55,6.49-7.48,11.45-7.48Z"/>
+    </clipPath>
+    <clipPath id="clippath-5">
+      <rect class="cls-13" x="1452.24" y="574.19" width="388.76" height="321.64"/>
+    </clipPath>
+  </defs>
+  <g>
+    <g>
+      <g class="cls-32">
+        <g>
+          <g class="cls-14">
+            <rect class="cls-13" x="1217.02" y="959.41" width="465.36" height="467.18"/>
+          </g>
+          <rect class="cls-13" x="1219.51" y="958.59" width="461.1" height="468.95"/>
+        </g>
+      </g>
+      <path class="cls-13" d="M1430.15,959.41h244.06c1.8,0,3.48.91,4.47,2.42.99,1.51,1.14,3.41.42,5.06l-198.4,452.32c-1.99,4.55-6.49,7.48-11.45,7.48h-244.06c-1.8,0-3.48-.91-4.47-2.42-.99-1.51-1.14-3.41-.42-5.06l198.4-452.32c1.99-4.55,6.49-7.48,11.45-7.48Z"/>
+    </g>
+    <g>
+      <g class="cls-29">
+        <g>
+          <g class="cls-18">
+            <rect class="cls-13" x="997.32" y="698.43" width="465.36" height="467.18"/>
+          </g>
+          <rect class="cls-13" x="999.86" y="697.96" width="461.1" height="468.08"/>
+        </g>
+      </g>
+      <path class="cls-13" d="M1210.45,698.43h244.06c1.8,0,3.48.91,4.47,2.42.99,1.51,1.14,3.41.42,5.06l-198.4,452.32c-1.99,4.55-6.49,7.48-11.45,7.48h-244.06c-1.8,0-3.48-.91-4.47-2.42-.99-1.51-1.14-3.41-.42-5.06l198.4-452.32c1.99-4.55,6.49-7.48,11.45-7.48Z"/>
+    </g>
+    <g>
+      <g class="cls-4">
+        <g>
+          <g class="cls-16">
+            <rect class="cls-13" x="1449.7" y="574.24" width="393.82" height="321.08"/>
+          </g>
+          <rect class="cls-13" x="1452.24" y="574.19" width="388.76" height="321.64"/>
+        </g>
+      </g>
+      <path class="cls-13" d="M1598.7,574.24h236.61c1.8,0,3.48.91,4.47,2.42.99,1.51,1.14,3.41.42,5.06l-134.27,306.11c-1.99,4.55-6.49,7.48-11.45,7.48h-236.61c-1.8,0-3.48-.91-4.47-2.42-.99-1.51-1.14-3.41-.42-5.06l134.27-306.11c1.99-4.55,6.49-7.48,11.45-7.48Z"/>
+    </g>
+  </g>
+  <text class="cls-3" transform="translate(92.08 142.4)"><tspan x="0" y="0">BRAND MISSION &amp; VISION</tspan></text>
+  <text class="cls-2" transform="translate(1588.3983 335.2038)"><tspan x="0" y="0">MISSION</tspan></text>
+  <text class="cls-24" transform="translate(931.96 404.07)"><tspan class="cls-26" x="0" y="0">T</tspan><tspan x="17.04" y="0">o build p</tspan><tspan class="cls-17" x="164.88" y="0">r</tspan><tspan x="177.76" y="0">a</tspan><tspan class="cls-1" x="197.04" y="0">c</tspan><tspan x="215.48" y="0">tica</tspan><tspan class="cls-9" x="275.28" y="0">l</tspan><tspan x="284.31" y="0">, lasting capabili</tspan><tspan class="cls-5" x="551.43" y="0">t</tspan><tspan x="565.03" y="0">y ac</tspan><tspan class="cls-23" x="629.55" y="0">r</tspan><tspan x="642.23" y="0">oss leadershi</tspan><tspan class="cls-7" x="856.18" y="0">p</tspan><tspan x="877.98" y="0">, </tspan><tspan x="-33.2" y="48">cultu</tspan><tspan class="cls-9" x="51.48" y="48">r</tspan><tspan class="cls-20" x="64.16" y="48">e</tspan><tspan x="83.72" y="48">, sale</tspan><tspan class="cls-27" x="165.07" y="48">s</tspan><tspan x="180.47" y="48">, </tspan><tspan class="cls-25" x="197.23" y="48">c</tspan><tspan x="214.91" y="48">ommunic</tspan><tspan class="cls-10" x="375.11" y="48">a</tspan><tspan x="394.23" y="48">tion, secu</tspan><tspan class="cls-21" x="553.59" y="48">r</tspan><tspan class="cls-31" x="566.83" y="48">i</tspan><tspan class="cls-22" x="576.19" y="48">t</tspan><tspan class="cls-30" x="589.79" y="48">y</tspan><tspan x="607.07" y="48">, and </tspan><tspan class="cls-8" x="696.34" y="48">t</tspan><tspan x="709.34" y="48">echnology </tspan><tspan x="278.07" y="96">— </tspan><tspan class="cls-9" x="326.55" y="96">r</tspan><tspan x="339.23" y="96">ein</tspan><tspan class="cls-6" x="390.83" y="96">f</tspan><tspan x="401.99" y="96">o</tspan><tspan class="cls-23" x="423.95" y="96">r</tspan><tspan class="cls-8" x="436.63" y="96">c</tspan><tspan class="cls-31" x="454.31" y="96">ed u</tspan><tspan class="cls-10" x="527.43" y="96">n</tspan><tspan x="549.47" y="96">til the change hold</tspan><tspan class="cls-27" x="862.58" y="96">s</tspan><tspan x="877.98" y="96">.</tspan></text>
+  <text class="cls-2" transform="translate(95.85 682.39)"><tspan x="0" y="0">VISION</tspan></text>
+  <text class="cls-24" transform="translate(95.85 746.57)"><tspan class="cls-26" x="0" y="0">T</tspan><tspan x="17.04" y="0">o be</tspan><tspan class="cls-25" x="90.28" y="0">c</tspan><tspan x="107.96" y="0">ome the definiti</tspan><tspan class="cls-9" x="373.43" y="0">v</tspan><tspan x="392.27" y="0">e </tspan><tspan class="cls-9" x="420.79" y="0">w</tspan><tspan x="449.83" y="0">o</tspan><tspan class="cls-28" x="471.79" y="0">r</tspan><tspan x="485.03" y="0">k</tspan><tspan class="cls-15" x="503.79" y="0">f</tspan><tspan x="514.95" y="0">o</tspan><tspan class="cls-9" x="536.91" y="0">r</tspan><tspan class="cls-8" x="549.59" y="0">c</tspan><tspan x="567.27" y="0">e t</tspan><tspan class="cls-17" x="609.03" y="0">r</tspan><tspan x="621.91" y="0">ans</tspan><tspan class="cls-6" x="679.23" y="0">f</tspan><tspan x="690.39" y="0">o</tspan><tspan class="cls-21" x="712.35" y="0">r</tspan><tspan x="725.59" y="0">m</tspan><tspan class="cls-10" x="758.95" y="0">a</tspan><tspan x="778.07" y="0">tion </tspan><tspan x="0" y="48">pa</tspan><tspan class="cls-11" x="42.04" y="48">r</tspan><tspan x="56.08" y="48">tner ac</tspan><tspan class="cls-9" x="170.32" y="48">r</tspan><tspan x="183" y="48">oss Bangladesh and the wider </tspan><tspan class="cls-23" x="687.91" y="48">r</tspan><tspan class="cls-31" x="700.59" y="48">e</tspan><tspan class="cls-8" x="720.63" y="48">g</tspan><tspan x="742.75" y="48">ion — whe</tspan><tspan class="cls-23" x="924.9" y="48">r</tspan><tspan class="cls-31" x="937.58" y="48">e </tspan><tspan x="0" y="96">capabili</tspan><tspan class="cls-5" x="130.16" y="96">t</tspan><tspan class="cls-30" x="143.76" y="96">y</tspan><tspan x="161.04" y="96">, not capita</tspan><tspan class="cls-9" x="345.51" y="96">l</tspan><tspan x="354.55" y="96">, defines h</tspan><tspan class="cls-12" x="523.59" y="96">o</tspan><tspan x="545.27" y="96">w far a business can </tspan><tspan class="cls-8" x="0" y="144">g</tspan><tspan class="cls-9" x="22.12" y="144">r</tspan><tspan class="cls-19" x="34.8" y="144">o</tspan><tspan class="cls-30" x="56.48" y="144">w</tspan><tspan x="84.36" y="144">.</tspan></text>
+</svg>

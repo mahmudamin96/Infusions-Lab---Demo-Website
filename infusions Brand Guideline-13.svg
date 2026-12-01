@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        letter-spacing: .11em;
+      }
+
+      .cls-3 {
+        letter-spacing: .11em;
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        letter-spacing: .11em;
+      }
+
+      .cls-6, .cls-2 {
+        fill: #4a4749;
+        font-family: Oswald-Light, USCWPP+Oswald-Light;
+        font-size: 65.41px;
+        font-weight: 300;
+      }
+
+      .cls-7 {
+        letter-spacing: .11em;
+      }
+
+      .cls-8 {
+        letter-spacing: .11em;
+      }
+    </style>
+  </defs>
+  <rect class="cls-4" width="1920" height="1080"/>
+  <g>
+    <text class="cls-6" transform="translate(337.69 442.6) scale(1 1.02)"><tspan class="cls-5" x="0" y="0" xml:space="preserve">Aa  </tspan><tspan class="cls-3" x="113.17" y="0">Bb</tspan><tspan class="cls-5" x="187.96" y="0" xml:space="preserve"> C</tspan><tspan class="cls-3" x="248.57" y="0">c</tspan><tspan class="cls-5" x="281.38" y="0"> </tspan><tspan class="cls-7" x="302.05" y="0">D</tspan><tspan class="cls-5" x="343.52" y="0">d </tspan><tspan class="cls-3" x="398.51" y="0">Ee</tspan><tspan class="cls-5" x="465.19" y="0" xml:space="preserve"> F</tspan><tspan class="cls-3" x="518.42" y="0">f</tspan><tspan class="cls-5" x="543.34" y="0"> </tspan><tspan class="cls-7" x="564.02" y="0">Gg</tspan><tspan class="cls-5" x="640.98" y="0"> </tspan><tspan class="cls-7" x="661.65" y="0">Hh</tspan><tspan class="cls-5" x="739.29" y="0"> </tspan><tspan class="cls-3" x="759.96" y="0">Ii</tspan><tspan class="cls-5" x="802.59" y="0" xml:space="preserve"> J</tspan><tspan class="cls-3" x="848.83" y="0">j</tspan><tspan class="cls-5" x="870.15" y="0" xml:space="preserve"> K</tspan><tspan class="cls-8" x="929.09" y="0">k</tspan><tspan class="cls-1" x="962.67" y="0"> </tspan><tspan class="cls-8" x="983.35" y="0">L</tspan><tspan class="cls-1" x="1015.74" y="0">l Mm </tspan><tspan class="cls-3" x="1176.45" y="0">N</tspan><tspan x="1217.85" y="0">n</tspan></text>
+    <text class="cls-2" transform="translate(415.78 550.57) scale(1 1.02)"><tspan x="0" y="0">Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz</tspan></text>
+    <text class="cls-2" transform="translate(717.82 657.12) scale(1 1.02)"><tspan x="0" y="0">1 2 3 4 5 6 7 8 9 @ #</tspan></text>
+  </g>
+</svg>

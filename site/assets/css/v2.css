@@ -1,0 +1,193 @@
+/* =========================================================
+   v2 — Figma sync, real imagery, three.js / Motion / fluid / cursor
+   ========================================================= */
+figure { margin: 0; }
+.photo, .portrait { position: relative; overflow: hidden; }
+.photo img, .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.2s var(--ease), filter .6s; }
+.photo:has(img)::after, .portrait:has(img)::before, .portrait:has(img)::after { display: none; }
+.case:hover .photo img, .article:hover .photo img, .person:hover .portrait img { transform: scale(1.05); }
+
+/* Hero photo (from Figma) */
+.hero-photo {
+  background:
+    linear-gradient(90deg, rgba(14,12,11,.82) 0%, rgba(14,12,11,.45) 45%, rgba(14,12,11,.08) 100%),
+    linear-gradient(0deg, rgba(14,12,11,.55) 0%, rgba(14,12,11,0) 35%),
+    url("../img/hero.webp") center / cover no-repeat, #2b2522;
+}
+.caret-d { font-size: .7em; opacity: .7; }
+.hero-3d { position: absolute; inset: -12%; display: none; }
+.hero-ascii.has-3d .hero-3d { display: block; }
+.hero-ascii.has-3d .ascii { display: none; }
+.hero-3d table { width: 100% !important; height: 100% !important; }
+.hero-3d td { font-family: var(--f-mono) !important; color: var(--coral) !important; }
+
+/* Pre-animation state (Motion drives the entrance; CSS failsafe reveals after 3.5s) */
+.pre-anim [data-hero] { opacity: 0; animation: failsafe 0s linear 3.5s forwards; }
+.hero-title .hl { display: inline-block; }
+@keyframes failsafe { to { opacity: 1; transform: none; } }
+.has-motion [data-reveal] { opacity: 0; transform: none; transition: none; }
+.has-motion .step[data-reveal] { transform: translateY(calc(var(--i, 0) * -24px)); }
+.has-motion .reveal-mask[data-reveal] { opacity: 1; }
+
+/* Clients — Figma: heading left, tag beneath to the right */
+.clients-head { justify-content: flex-start; align-items: flex-end; gap: 28px; }
+.clients-tag { margin: 0 0 4px; transform: translateY(18px); }
+img.client-logo { padding: 0; background: none; border-radius: 0; height: 26px; width: auto; max-width: 48px; object-fit: contain; }
+.client-type { margin-top: 12px; }
+:root[data-theme="dark"] img.client-logo { filter: grayscale(1) brightness(1.7) contrast(.9); opacity: .8; transition: filter .4s, opacity .4s; }
+:root[data-theme="dark"] .client:hover img.client-logo { filter: none; opacity: 1; }
+.drag-hint { font-size: 12px; }
+
+/* Results — light uses the Figma logo grid, dark keeps the terminal log */
+.link-plain { font-weight: 500; color: var(--muted); transition: color .3s; }
+.link-plain:hover { color: var(--accent); }
+.trusted { margin-top: 72px; }
+.trusted p { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+.trusted-grid { display: grid; grid-template-columns: repeat(2, 150px); gap: 16px; }
+.trusted-grid span { height: 44px; display: grid; place-items: center; border-radius: 6px; background: #E9E7E5; font-size: 13px; color: #9a9a9a; }
+:root[data-theme="light"] .log { display: none; }
+:root[data-theme="dark"] .trusted { display: none; }
+.avatars img { width: 42px; height: 42px; border-radius: 50%; border: 3px solid #fff; object-fit: cover; margin-right: -12px; background: #ddd; }
+:root[data-theme="dark"] .avatars img { border-radius: 0; border-color: var(--red); filter: grayscale(1); }
+.tile-photo-a, .tile-photo-b { border-radius: var(--r-lg); }
+:root[data-theme="dark"] .tile-photo-a img, :root[data-theme="dark"] .tile-photo-b img { filter: grayscale(1) contrast(1.05) brightness(.8); }
+:root[data-theme="light"] .tile-red .tile-k { display: block; visibility: hidden; height: 40px; margin-top: 18px; }
+:root[data-theme="light"] .tile-red::after { content: ""; position: absolute; left: 24px; top: 84px; width: 1.5px; height: 40px; background: rgba(255,255,255,.55); }
+
+/* Case studies */
+.case .photo { background: #ddd; }
+.mask-photo { position: absolute; left: 50%; top: 28px; width: 230px; height: auto; transform: translateX(-50%); transition: transform .9s var(--ease), filter .6s; filter: drop-shadow(0 20px 30px rgba(0,0,0,.18)); }
+.case-featured:hover .mask-photo { transform: translateX(-50%) scale(1.04) rotate(-1.5deg); }
+:root[data-theme="dark"] .mask-photo, :root[data-theme="dark"] .case .photo img { filter: grayscale(1) contrast(1.05); }
+:root[data-theme="dark"] .case:hover .photo img { filter: none; }
+
+/* Industries — Figma glass renders (light) upgraded to live three.js glass; ASCII crops (dark) */
+.glass3d { position: relative; width: 100%; height: 100%; }
+.glass3d img { display: block; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; transition: opacity .8s; }
+.glass3d canvas { position: absolute; inset: 0; width: 100% !important; height: 100% !important; opacity: 0; transition: opacity 1s; }
+.glass3d.is-3d img { opacity: 0; }
+.glass3d.is-3d canvas { opacity: 1; }
+.ind-visual[data-visual="tall"] { left: 0; right: 0; bottom: 0; height: 320px; }
+.ind-visual[data-visual="wide"] { left: auto; right: 0; bottom: 0; width: 230px; height: 210px; }
+:root[data-theme="dark"] .glass3d { display: none; }
+:root[data-theme="dark"] .ind-visual { left: 0 !important; right: 0 !important; top: 0 !important; bottom: 0 !important; width: auto !important; height: auto !important; }
+
+/* Team — real portraits, LinkedIn icons */
+.founder-photo { height: 570px; }
+.founder-photo img { object-position: center 20%; }
+.person .portrait { height: 330px; }
+.li-icon { display: inline-grid; place-items: center; width: 24px; height: 24px; flex: none; transition: transform .4s var(--ease); }
+.li-icon:hover { transform: translateY(-2px) scale(1.08); }
+.li-icon img { width: 22px; height: 22px; }
+.signature .li-icon { margin-left: auto; }
+:root[data-theme="dark"] .portrait img { filter: grayscale(1) contrast(1.05); }
+:root[data-theme="dark"] .person:hover .portrait img, :root[data-theme="dark"] .founder-photo img { filter: grayscale(.15); }
+
+/* AI readiness — fluid canvas + light question card */
+.readiness { position: relative; overflow: hidden; isolation: isolate; }
+.fluid { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; border-radius: inherit; }
+.readiness > :not(.fluid) { position: relative; z-index: 1; }
+:root[data-theme="dark"] .readiness { padding: 56px; border: 1px solid var(--line); background: #151515; }
+.q-head, .q-progress { display: none; }
+:root[data-theme="light"] .terminal { background: #fff; color: var(--ink); border: 0; border-radius: 16px; box-shadow: 0 30px 60px rgba(0,0,0,.25); }
+:root[data-theme="light"] .term-bar, :root[data-theme="light"] .term-line, :root[data-theme="light"] .term-foot { display: none; }
+:root[data-theme="light"] .q-head { display: block; font-size: 13px; color: var(--muted); }
+:root[data-theme="light"] .q-progress { display: block; height: 6px; border-radius: 3px; background: #E8E6E4; overflow: hidden; }
+:root[data-theme="light"] .q-progress i { display: block; height: 100%; width: var(--qp, 25%); background: var(--red); border-radius: 3px; transition: width .8s var(--ease); }
+:root[data-theme="light"] .term-q { color: var(--ink); font-weight: 600; font-size: 19px; }
+:root[data-theme="light"] .opt { font: 500 15px var(--f-sans); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 13px 14px; }
+:root[data-theme="light"] .opt:hover { border-color: #bbb; color: var(--ink); }
+:root[data-theme="light"] .opt .box::before { content: ""; display: inline-block; width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid #bbb; vertical-align: -3px; box-sizing: border-box; }
+:root[data-theme="light"] .opt.is-on { background: var(--accent-tint); border: 2px solid var(--red); color: var(--ink); }
+:root[data-theme="light"] .opt.is-on .box::before { border: 5px solid var(--red); }
+
+/* Program finder (inline section, Figma) */
+.finder-sec { background: var(--bg); }
+.finder-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 48px; }
+.finder-head .lead { margin-top: 14px; }
+.steps-ind { display: grid; grid-template-columns: 110px 110px; gap: 10px 6px; }
+.steps-ind span { grid-column: 1 / -1; font-size: 12px; color: var(--muted); text-transform: uppercase; }
+.steps-ind i { height: 4px; border-radius: 2px; background: var(--line); transition: background .5s; }
+.steps-ind i.on { background: var(--red); }
+:root[data-theme="dark"] .steps-ind i { border-radius: 0; }
+:root[data-theme="dark"] .steps-ind i.on { background: var(--accent); }
+.finder-body { display: grid; grid-template-columns: 1fr 420px; gap: 32px; }
+.tile-opt { min-height: 88px; }
+
+/* Footer — Figma headings, real social icons */
+.f-nav { gap: 72px; }
+.f-h { margin-bottom: 26px; font: 400 16px var(--f-mono); color: #cfcfcf; letter-spacing: .02em; }
+.social { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; color: #6b6b6b !important; text-decoration: none !important; }
+.social img { width: 16px; height: 16px; }
+.social:hover { color: #fff !important; }
+
+/* Custom cursor */
+.cursor { position: fixed; inset: 0; z-index: 200; pointer-events: none; display: none; }
+.has-cursor .cursor { display: block; }
+.has-cursor body, .has-cursor a, .has-cursor button, .has-cursor [data-cursor] { cursor: none; }
+.has-cursor input, .has-cursor textarea, .has-cursor select { cursor: text; }
+.cursor-dot, .cursor-ring { position: absolute; left: 0; top: 0; border-radius: 50%; will-change: transform; }
+.cursor-dot { width: 8px; height: 8px; margin: -4px 0 0 -4px; background: var(--red); transition: opacity .3s; }
+.cursor-ring { width: 40px; height: 40px; margin: -20px 0 0 -20px; border: 1.5px solid rgba(163,30,39,.55); display: grid; place-items: center; transition: width .45s var(--ease), height .45s var(--ease), margin .45s var(--ease), background-color .35s, border-color .35s, border-radius .35s; }
+:root[data-theme="dark"] .cursor-dot { background: var(--coral); border-radius: 0; }
+:root[data-theme="dark"] .cursor-ring { border-radius: 0; border-color: rgba(214,72,60,.6); }
+.cursor-label { font: 600 11px/1 var(--f-sans); font-style: normal; letter-spacing: .06em; text-transform: uppercase; color: #fff; opacity: 0; transition: opacity .25s; white-space: nowrap; }
+:root[data-theme="dark"] .cursor-label { font-family: var(--f-mono); font-weight: 500; color: #151515; }
+.cursor.is-link .cursor-ring { width: 64px; height: 64px; margin: -32px 0 0 -32px; background: rgba(163,30,39,.12); border-color: rgba(163,30,39,.35); }
+.cursor.is-label .cursor-ring { width: 84px; height: 84px; margin: -42px 0 0 -42px; background: var(--red); border-color: var(--red); }
+:root[data-theme="dark"] .cursor.is-label .cursor-ring { background: var(--coral); border-color: var(--coral); }
+.cursor.is-label .cursor-label { opacity: 1; }
+.cursor.is-label .cursor-dot, .cursor.is-link .cursor-dot { opacity: 0; }
+.cursor.is-text .cursor-ring { width: 3px; height: 30px; margin: -15px 0 0 -1.5px; border-radius: 2px; background: var(--red); border-color: transparent; }
+.cursor.is-text .cursor-dot { opacity: 0; }
+.cursor.is-down .cursor-ring { scale: .85; }
+.cursor.is-hidden { opacity: 0; }
+
+@media (max-width: 960px) {
+  .finder-head { flex-direction: column; align-items: flex-start; }
+  .finder-body { grid-template-columns: 1fr; }
+  .trusted-grid { grid-template-columns: repeat(2, 1fr); }
+  .founder-photo { height: 420px; }
+  .clients-tag { transform: none; }
+  .clients-head { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .ind-visual[data-visual="wide"] { width: 170px; height: 160px; }
+  :root[data-theme="dark"] .readiness { padding: 32px; }
+}
+
+/* Featured case — photo seen through a large brand-mark cut-out (Figma) */
+.case-featured { border-radius: 0 !important; }
+.case-featured .mask-photo {
+  position: absolute; inset: 0; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; transform: none; filter: none;
+  -webkit-mask: url("../img/mark.svg") no-repeat; mask: url("../img/mark.svg") no-repeat;
+  -webkit-mask-size: 108% auto; mask-size: 108% auto;
+  -webkit-mask-position: -2% -18%; mask-position: -2% -18%;
+  transition: -webkit-mask-size 1.2s var(--ease), mask-size 1.2s var(--ease), -webkit-mask-position 1.2s var(--ease), mask-position 1.2s var(--ease);
+}
+.case-featured:hover .mask-photo { transform: none; -webkit-mask-size: 118% auto; mask-size: 118% auto; -webkit-mask-position: -6% -22%; mask-position: -6% -22%; }
+:root[data-theme="dark"] .case-featured .mask-photo { filter: grayscale(1) contrast(1.05); }
+
+/* ---------- Smooth scroll (Lenis) + scroll-driven effects ---------- */
+html.lenis, html.lenis body { height: auto; }
+html.lenis { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: clip; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+
+/* Parallax photos: the image is slightly oversized so it can drift inside its frame */
+.par img { scale: 1.14; transition: scale 1.2s var(--ease), filter .6s; will-change: transform; }
+.case:hover .photo.par img, .article:hover .photo.par img, .person:hover .portrait.par img { transform: none; scale: 1.2; }
+.case:hover .photo img, .article:hover .photo img, .person:hover .portrait img { transform: none; }
+
+/* Velocity-reactive marquee */
+.marquee-row { transform: skewX(var(--skew, 0deg)); transition: transform .5s var(--ease); }
+
+/* Word-by-word fill */
+.fill-words .w { opacity: var(--wo, .16); transition: opacity .35s linear; }
+
+/* Cursor = Infusions Lab logo mark */
+.cursor-dot { width: 22px; height: 22px; margin: -11px 0 0 -11px; background: none !important; border-radius: 0 !important; transition: opacity .3s, scale .45s var(--ease), rotate .45s var(--ease); }
+.cursor-dot svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 2px 4px rgba(0,0,0,.18)); }
+:root[data-theme="dark"] .cursor-dot { --mk: var(--coral); }
+.cursor.is-link .cursor-dot { opacity: 1; scale: 1.35; rotate: -12deg; }
+.cursor.is-down .cursor-dot { scale: .8; }
+.cursor.is-label .cursor-dot, .cursor.is-text .cursor-dot { opacity: 0; }

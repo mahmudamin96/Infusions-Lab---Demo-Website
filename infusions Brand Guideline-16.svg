@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1 {
+        opacity: .6;
+      }
+
+      .cls-2 {
+        clip-path: url(#clippath-6);
+      }
+
+      .cls-3 {
+        clip-path: url(#clippath-7);
+      }
+
+      .cls-4 {
+        clip-path: url(#clippath-4);
+      }
+
+      .cls-5 {
+        fill: #fff;
+        font-family: Oswald-Bold, GCIQBR+Oswald-Bold;
+        font-size: 221.55px;
+        font-weight: 700;
+      }
+
+      .cls-6, .cls-7 {
+        stroke: #fff;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-6, .cls-7, .cls-8 {
+        fill: none;
+      }
+
+      .cls-7 {
+        stroke-width: .5px;
+      }
+
+      .cls-9 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-10 {
+        clip-path: url(#clippath-5);
+      }
+
+      .cls-11 {
+        clip-path: url(#clippath-8);
+      }
+
+      .cls-12 {
+        clip-path: url(#clippath-3);
+      }
+
+      .cls-13 {
+        fill: #a31e27;
+      }
+
+      .cls-14 {
+        clip-path: url(#clippath-2);
+      }
+
+      .cls-15 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <path class="cls-6" d="M1585.42,313.92h198.92c1.47,0,2.84.74,3.64,1.97.8,1.23.93,2.78.34,4.13l-161.7,368.66c-1.63,3.71-5.29,6.1-9.34,6.1h-198.92c-1.47,0-2.84-.74-3.64-1.97-.8-1.23-.93-2.78-.34-4.13l161.7-368.66c1.63-3.71,5.29-6.1,9.34-6.1Z"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="cls-6" x="1413.74" y="313.26" width="375.82" height="382.21"/>
+    </clipPath>
+    <clipPath id="clippath-2">
+      <path class="cls-6" d="M1406.35,101.22h198.92c1.47,0,2.84.74,3.64,1.97.8,1.23.93,2.78.34,4.13l-161.7,368.66c-1.63,3.71-5.29,6.1-9.34,6.1h-198.92c-1.47,0-2.84-.74-3.64-1.97-.8-1.23-.93-2.78-.34-4.13l161.7-368.66c1.63-3.71,5.29-6.1,9.34-6.1Z"/>
+    </clipPath>
+    <clipPath id="clippath-3">
+      <rect class="cls-6" x="1234.71" y="100.84" width="375.82" height="381.5"/>
+    </clipPath>
+    <clipPath id="clippath-4">
+      <path class="cls-6" d="M1722.8,0h192.85c1.47,0,2.84.74,3.64,1.97.8,1.23.93,2.78.34,4.13l-109.43,249.5c-1.63,3.71-5.29,6.1-9.34,6.1h-192.85c-1.47,0-2.84-.74-3.64-1.97-.8-1.23-.93-2.78-.34-4.13L1713.46,6.1c1.63-3.71,5.29-6.1,9.34-6.1Z"/>
+    </clipPath>
+    <clipPath id="clippath-5">
+      <rect class="cls-6" x="1603.43" y="-.04" width="316.85" height="262.15"/>
+    </clipPath>
+    <clipPath id="clippath-6">
+      <rect class="cls-8" x="1980" width="1920" height="1080"/>
+    </clipPath>
+    <clipPath id="clippath-7">
+      <path class="cls-7" d="M2215.66,42.45h343.12c2.53,0,4.9,1.28,6.28,3.4,1.39,2.12,1.61,4.8.59,7.12l-278.92,635.91c-2.8,6.39-9.12,10.52-16.1,10.52h-343.12c-2.53,0-4.9-1.28-6.28-3.4-1.39-2.12-1.61-4.8-.59-7.12L2199.56,52.97c2.8-6.39,9.12-10.52,16.1-10.52Z"/>
+    </clipPath>
+    <clipPath id="clippath-8">
+      <rect class="cls-7" x="1919.58" y="41.79" width="648.27" height="658.07"/>
+    </clipPath>
+  </defs>
+  <rect class="cls-13" x="0" width="1920" height="1080"/>
+  <g>
+    <g>
+      <g class="cls-15">
+        <g>
+          <g class="cls-9">
+            <rect class="cls-6" x="1411.71" y="313.92" width="379.29" height="380.77"/>
+          </g>
+          <rect class="cls-6" x="1413.74" y="313.26" width="375.82" height="382.21"/>
+        </g>
+      </g>
+      <path class="cls-6" d="M1585.42,313.92h198.92c1.47,0,2.84.74,3.64,1.97.8,1.23.93,2.78.34,4.13l-161.7,368.66c-1.63,3.71-5.29,6.1-9.34,6.1h-198.92c-1.47,0-2.84-.74-3.64-1.97-.8-1.23-.93-2.78-.34-4.13l161.7-368.66c1.63-3.71,5.29-6.1,9.34-6.1Z"/>
+    </g>
+    <g>
+      <g class="cls-14">
+        <g>
+          <g class="cls-12">
+            <rect class="cls-6" x="1232.64" y="101.22" width="379.29" height="380.77"/>
+          </g>
+          <rect class="cls-6" x="1234.71" y="100.84" width="375.82" height="381.5"/>
+        </g>
+      </g>
+      <path class="cls-6" d="M1406.35,101.22h198.92c1.47,0,2.84.74,3.64,1.97.8,1.23.93,2.78.34,4.13l-161.7,368.66c-1.63,3.71-5.29,6.1-9.34,6.1h-198.92c-1.47,0-2.84-.74-3.64-1.97-.8-1.23-.93-2.78-.34-4.13l161.7-368.66c1.63-3.71,5.29-6.1,9.34-6.1Z"/>
+    </g>
+    <g>
+      <g class="cls-4">
+        <g>
+          <g class="cls-10">
+            <rect class="cls-6" x="1601.35" width="320.98" height="261.69"/>
+          </g>
+          <rect class="cls-6" x="1603.43" y="-.04" width="316.85" height="262.15"/>
+        </g>
+      </g>
+      <path class="cls-6" d="M1722.8,0h192.85c1.47,0,2.84.74,3.64,1.97.8,1.23.93,2.78.34,4.13l-109.43,249.5c-1.63,3.71-5.29,6.1-9.34,6.1h-192.85c-1.47,0-2.84-.74-3.64-1.97-.8-1.23-.93-2.78-.34-4.13L1713.46,6.1c1.63-3.71,5.29-6.1,9.34-6.1Z"/>
+    </g>
+  </g>
+  <text class="cls-5" transform="translate(57.17 945)"><tspan x="0" y="0">PATTERN</tspan></text>
+  <g class="cls-2">
+    <g class="cls-1">
+      <g>
+        <g class="cls-3">
+          <g>
+            <g class="cls-11">
+              <rect class="cls-7" x="1916.02" y="42.45" width="654.25" height="656.81"/>
+            </g>
+            <rect class="cls-7" x="1919.58" y="41.79" width="648.27" height="658.07"/>
+          </g>
+        </g>
+        <path class="cls-7" d="M2215.66,42.45h343.12c2.53,0,4.9,1.28,6.28,3.4,1.39,2.12,1.61,4.8.59,7.12l-278.92,635.91c-2.8,6.39-9.12,10.52-16.1,10.52h-343.12c-2.53,0-4.9-1.28-6.28-3.4-1.39-2.12-1.61-4.8-.59-7.12L2199.56,52.97c2.8-6.39,9.12-10.52,16.1-10.52Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

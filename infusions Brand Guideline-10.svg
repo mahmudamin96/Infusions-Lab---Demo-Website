@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        fill: #606161;
+      }
+
+      .cls-4, .cls-5, .cls-6 {
+        fill: #fff;
+      }
+
+      .cls-7 {
+        stroke: #fff;
+      }
+
+      .cls-7, .cls-8 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-5, .cls-3 {
+        font-family: Gilroy-Regular, ABEGVD+Gilroy-Regular;
+        font-size: 40.12px;
+      }
+
+      .cls-2, .cls-6 {
+        font-family: Oswald-Bold, GCIQBR+Oswald-Bold;
+        font-size: 56.31px;
+        font-weight: 700;
+      }
+
+      .cls-8 {
+        stroke: #606161;
+      }
+
+      .cls-9 {
+        fill: #1f3955;
+      }
+
+      .cls-10 {
+        fill: #151515;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" width="1920" height="270"/>
+  <rect class="cls-10" y="270" width="1920" height="270"/>
+  <rect class="cls-9" y="540" width="1920" height="270"/>
+  <rect class="cls-4" y="810" width="1920" height="270"/>
+  <g>
+    <text class="cls-6" transform="translate(97.44 128.65)"><tspan x="0" y="0">SECONDARY</tspan><tspan x="0" y="58.86">COLORS</tspan></text>
+    <g>
+      <text class="cls-5" transform="translate(555.92 148.3)"><tspan x="0" y="0">HEX- #A31E27</tspan></text>
+      <rect class="cls-7" x="462.5" y="80.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+      <text class="cls-5" transform="translate(996.94 148.3)"><tspan x="0" y="0">RGB= 163, 30, 39</tspan></text>
+      <rect class="cls-7" x="927.9" y="80.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+      <text class="cls-5" transform="translate(1424.9492 146.2067)"><tspan x="0" y="0">CMYK= 24, 100, 93, 18</tspan></text>
+      <rect class="cls-7" x="1393.3" y="80.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+    </g>
+  </g>
+  <text class="cls-6" transform="translate(97.44 398.65)"><tspan x="0" y="0">SECONDARY</tspan><tspan x="0" y="58.86">COLORS</tspan></text>
+  <text class="cls-5" transform="translate(555.92 418.3)"><tspan x="0" y="0">HEX- #151515</tspan></text>
+  <rect class="cls-7" x="462.5" y="350.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+  <text class="cls-5" transform="translate(1015.9027 418.3035)"><tspan x="0" y="0">RGB= 21, 21, 21</tspan></text>
+  <rect class="cls-7" x="927.9" y="350.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+  <text class="cls-5" transform="translate(1424.9492 416.2068)"><tspan x="0" y="0">CMYK= 73, 67, 65, 80</tspan></text>
+  <rect class="cls-7" x="1393.3" y="350.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+  <text class="cls-6" transform="translate(97.44 668.65)"><tspan x="0" y="0">SECONDARY</tspan><tspan x="0" y="58.86">COLORS</tspan></text>
+  <text class="cls-5" transform="translate(557.32 688.3)"><tspan x="0" y="0">HEX- #1F3955</tspan></text>
+  <rect class="cls-7" x="462.5" y="620.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+  <text class="cls-5" transform="translate(1012.0296 688.3035)"><tspan x="0" y="0">RGB= 31, 57, 85</tspan></text>
+  <rect class="cls-7" x="927.9" y="620.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+  <text class="cls-5" transform="translate(1429.3221 686.2068)"><tspan x="0" y="0">CMYK= 93, 76, 42, 35</tspan></text>
+  <rect class="cls-7" x="1393.3" y="620.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+  <text class="cls-2" transform="translate(97.44 938.65)"><tspan x="0" y="0">SECONDARY</tspan><tspan x="0" y="58.86">COLORS</tspan></text>
+  <text class="cls-3" transform="translate(555.92 958.3)"><tspan x="0" y="0">HEX- #FFFFFF</tspan></text>
+  <rect class="cls-8" x="462.5" y="890.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+  <text class="cls-3" transform="translate(973.67 958.3)"><tspan x="0" y="0">RGB= 255, 255, 255</tspan></text>
+  <rect class="cls-8" x="927.9" y="890.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+  <text class="cls-3" transform="translate(1461.9237 956.2068)"><tspan x="0" y="0">CMYK= 0, 0, 0, 0</tspan></text>
+  <rect class="cls-8" x="1393.3" y="890.86" width="432.14" height="108.29" rx="49.52" ry="49.52"/>
+</svg>

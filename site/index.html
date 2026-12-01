@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Infusions Lab | Workforce Transformation Consultants</title>
+  <meta name="description" content="Capability programs in AI adoption, leadership and culture for HR, L&amp;D and operations leaders. Designed to stick, with results you can measure." />
+  <meta property="og:title" content="Infusions Lab | Build AI-ready teams that deliver on strategy" />
+  <meta property="og:description" content="Seven capability programs, led by practitioners, measured at week 8." />
+  <meta property="og:image" content="assets/img/hero.webp" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="canonical" href="https://infusionslab.io/" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('il-theme');
+        var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        document.documentElement.classList.add('pre-anim');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Mrs+Saint+Delafield&family=Oswald:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=7" />
+  <link rel="stylesheet" href="assets/css/v2.css?v=7" />
+  <link rel="stylesheet" href="assets/css/chat.css?v=7" />
+  <script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/",
+      "webgl-fluid": "https://cdn.jsdelivr.net/npm/webgl-fluid@0.4.0/dist/webgl-fluid.mjs"
+  } }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"Infusions Lab","url":"https://infusionslab.io/","description":"Workforce transformation consultants delivering capability programs in AI adoption, leadership, culture, sales, feedback, cybersecurity and team reflection.","email":"hello@infusionslab.io","telephone":"+8801711000000","address":{"@type":"PostalAddress","streetAddress":"House 11/B, Road 30, Gulshan 1","addressLocality":"Dhaka","addressCountry":"BD"}}
+  </script>
+</head>
+<body>
+  <!-- Logo symbols (mark keeps brand red, letters follow currentColor) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="il-mark">
+        <path class="mk" d="M31.5909 28.29H49.5209C49.6509 28.29 49.7809 28.36 49.8509 28.47C49.9209 28.58 49.9309 28.72 49.8809 28.84L35.3009 62.07C35.1509 62.4 34.8209 62.62 34.4609 62.62H16.5309C16.4009 62.62 16.2709 62.55 16.2009 62.44C16.1309 62.33 16.1209 62.19 16.1709 62.07L30.7509 28.84C30.9009 28.51 31.2309 28.29 31.5909 28.29Z"/>
+        <path class="mk" d="M15.4512 9.12H33.3812C33.5112 9.12 33.6413 9.18999 33.7113 9.29999C33.7813 9.40999 33.7913 9.54998 33.7413 9.66998L19.1613 42.9C19.0113 43.23 18.6812 43.45 18.3212 43.45H0.391247C0.261247 43.45 0.13123 43.38 0.0612302 43.27C-0.0087698 43.16 -0.0187381 43.02 0.0312619 42.9L14.6113 9.66998C14.7613 9.33998 15.0912 9.12 15.4512 9.12Z"/>
+        <path class="mk" d="M43.9715 0H61.3515C61.4815 0 61.6115 0.0699927 61.6815 0.179993C61.7515 0.289993 61.7615 0.429988 61.7115 0.549988L51.8515 23.04C51.7015 23.37 51.3715 23.59 51.0115 23.59H33.6315C33.5015 23.59 33.3715 23.52 33.3015 23.41C33.2315 23.3 33.2215 23.16 33.2715 23.04L43.1315 0.549988C43.2815 0.219988 43.6115 0 43.9715 0Z"/>
+      </g>
+      <g id="il-word" fill="currentColor">
+        <path d="M78.1008 12.45V13.39C77.1008 13.42 76.3307 13.54 75.8207 13.74C75.3007 13.94 74.9607 14.32 74.8107 14.87C74.6507 15.42 74.5707 16.27 74.5707 17.44V40.79C74.5707 41.92 74.6607 42.77 74.8307 43.33C75.0007 43.89 75.3508 44.27 75.8708 44.46C76.3908 44.65 77.1308 44.77 78.1108 44.84V45.78C77.2608 45.72 76.2008 45.68 74.9108 45.66C73.6208 45.64 72.3207 45.64 71.0007 45.64C69.4907 45.64 68.0807 45.64 66.7607 45.66C65.4407 45.68 64.3707 45.72 63.5607 45.78V44.84C64.5607 44.78 65.3207 44.65 65.8207 44.46C66.3207 44.27 66.6607 43.9 66.8307 43.33C67.0007 42.76 67.0908 41.92 67.0908 40.79V17.44C67.0908 16.28 67.0007 15.42 66.8307 14.87C66.6607 14.32 66.3108 13.94 65.7908 13.74C65.2708 13.54 64.5308 13.42 63.5508 13.39V12.45C64.3708 12.48 65.4307 12.51 66.7507 12.54C68.0707 12.57 69.4808 12.59 70.9908 12.59C72.3108 12.59 73.6108 12.57 74.9008 12.54C76.1908 12.51 77.2508 12.48 78.1008 12.45Z"/>
+        <path d="M96.6013 20.78C97.9213 20.78 98.9913 20.94 99.8313 21.27C100.661 21.6 101.311 22.05 101.781 22.61C102.281 23.21 102.651 23.98 102.891 24.92C103.131 25.86 103.241 27.13 103.241 28.73V41.39C103.241 42.71 103.471 43.6 103.921 44.07C104.371 44.54 105.151 44.78 106.251 44.78V45.77C105.651 45.74 104.761 45.7 103.571 45.65C102.381 45.6 101.201 45.58 100.041 45.58C98.8813 45.58 97.6813 45.6 96.5313 45.65C95.3813 45.7 94.5113 45.74 93.9213 45.77V44.78C94.8613 44.78 95.5213 44.54 95.9013 44.07C96.2813 43.6 96.4613 42.7 96.4613 41.39V26.75C96.4613 25.97 96.3813 25.28 96.2213 24.7C96.0613 24.12 95.7813 23.66 95.3713 23.33C94.9613 23 94.3513 22.84 93.5313 22.84C92.7113 22.84 91.9113 23.08 91.2013 23.55C90.4913 24.02 89.9313 24.67 89.5113 25.5C89.0913 26.33 88.8713 27.27 88.8713 28.3V41.39C88.8713 42.71 89.0713 43.6 89.4613 44.07C89.8513 44.54 90.5013 44.78 91.4113 44.78V45.77C90.8513 45.74 90.0213 45.7 88.9413 45.65C87.8613 45.6 86.7313 45.58 85.5713 45.58C84.4113 45.58 83.1513 45.6 81.9013 45.65C80.6413 45.7 79.7013 45.74 79.0813 45.77V44.78C80.1813 44.78 80.9613 44.54 81.4113 44.07C81.8613 43.6 82.0913 42.7 82.0913 41.39V26.56C82.0913 25.15 81.8813 24.1 81.4513 23.43C81.0313 22.76 80.2313 22.42 79.0713 22.42V21.43C80.0713 21.52 81.0513 21.57 81.9913 21.57C83.3113 21.57 84.5413 21.52 85.6913 21.41C86.8413 21.3 87.8913 21.14 88.8713 20.92V25.16C89.6513 23.56 90.7213 22.43 92.0713 21.77C93.4213 21.11 94.9313 20.78 96.5913 20.78H96.6013Z"/>
+        <path d="M118.731 8.96997C119.831 8.96997 120.791 9.10995 121.601 9.38995C122.421 9.66995 123.141 10.05 123.771 10.52C124.211 10.87 124.591 11.34 124.901 11.96C125.211 12.57 125.371 13.27 125.371 14.05C125.371 14.9 125.061 15.65 124.451 16.31C123.841 16.97 123.031 17.3 122.031 17.3C121.031 17.3 120.141 17 119.461 16.41C118.781 15.81 118.451 15 118.451 13.96C118.451 13.14 118.691 12.42 119.161 11.79C119.631 11.16 120.321 10.72 121.231 10.47C121.141 10.28 120.951 10.13 120.661 9.99997C120.381 9.86997 120.001 9.80997 119.531 9.80997C118.901 9.80997 118.381 9.91995 117.981 10.14C117.571 10.36 117.241 10.66 116.991 11.03C116.641 11.5 116.411 12.18 116.281 13.08C116.151 13.97 116.091 15.35 116.091 17.2V21.48H121.131V22.42H116.091V40.92C116.091 42.46 116.481 43.49 117.271 44C118.051 44.52 119.141 44.78 120.521 44.78V45.77C119.701 45.74 118.561 45.7 117.081 45.65C115.601 45.6 114.051 45.58 112.421 45.58C111.231 45.58 110.061 45.6 108.911 45.65C107.761 45.7 106.891 45.74 106.301 45.77V44.78C107.401 44.78 108.181 44.54 108.631 44.07C109.081 43.6 109.311 42.7 109.311 41.39V22.42H106.111V21.48H109.311C109.311 19.63 109.401 18.08 109.591 16.84C109.781 15.6 110.091 14.54 110.531 13.66C110.971 12.78 111.551 12 112.271 11.31C112.961 10.65 113.881 10.09 115.021 9.63995C116.171 9.18995 117.401 8.95996 118.721 8.95996L118.731 8.96997Z"/>
+        <path d="M144.621 20.93V40.66C144.621 42.07 144.841 43.12 145.281 43.79C145.721 44.47 146.501 44.8 147.631 44.8V45.79C146.661 45.7 145.681 45.65 144.711 45.65C143.391 45.65 142.171 45.7 141.041 45.79C139.911 45.88 138.841 46.06 137.841 46.31V42.07C137.091 43.64 136.041 44.76 134.711 45.44C133.381 46.11 131.891 46.45 130.261 46.45C128.941 46.45 127.871 46.28 127.061 45.93C126.241 45.59 125.601 45.15 125.131 44.61C124.601 44.01 124.221 43.23 124.001 42.26C123.781 41.29 123.671 40.03 123.671 38.49V26.58C123.671 25.17 123.461 24.12 123.031 23.45C122.611 22.78 121.811 22.44 120.651 22.44V21.45C121.651 21.54 122.631 21.59 123.571 21.59C124.891 21.59 126.121 21.54 127.271 21.43C128.421 21.32 129.471 21.16 130.451 20.94V40.43C130.451 41.22 130.521 41.91 130.661 42.5C130.801 43.1 131.081 43.56 131.481 43.89C131.891 44.22 132.481 44.38 133.271 44.38C134.121 44.38 134.881 44.14 135.551 43.67C136.221 43.2 136.771 42.55 137.201 41.72C137.621 40.89 137.841 39.95 137.841 38.92V26.58C137.841 25.17 137.631 24.12 137.201 23.45C136.781 22.78 135.981 22.44 134.821 22.44V21.45C135.821 21.54 136.801 21.59 137.741 21.59C139.061 21.59 140.291 21.54 141.441 21.43C142.591 21.32 143.641 21.16 144.621 20.94V20.93Z"/>
+        <path d="M157.331 20.78C158.651 20.78 159.801 20.94 160.791 21.27C161.781 21.6 162.491 21.92 162.931 22.23C164.001 22.95 164.661 22.48 164.911 20.82H165.901C165.841 21.7 165.791 22.77 165.761 24.05C165.731 25.32 165.711 27.01 165.711 29.11H164.721C164.561 27.95 164.261 26.8 163.831 25.67C163.391 24.54 162.751 23.61 161.921 22.89C161.091 22.17 160.011 21.81 158.701 21.81C157.791 21.81 157.021 22.07 156.391 22.59C155.761 23.11 155.451 23.85 155.451 24.83C155.451 25.81 155.731 26.6 156.301 27.3C156.861 28.01 157.591 28.68 158.491 29.32C159.381 29.96 160.321 30.65 161.291 31.37C162.331 32.15 163.271 32.93 164.111 33.7C164.961 34.47 165.631 35.31 166.131 36.22C166.631 37.13 166.881 38.21 166.881 39.47C166.881 40.88 166.471 42.11 165.661 43.17C164.841 44.22 163.771 45.03 162.441 45.59C161.111 46.15 159.621 46.44 157.991 46.44C157.051 46.44 156.211 46.35 155.471 46.16C154.731 45.97 154.101 45.74 153.561 45.45C153.151 45.26 152.771 45.08 152.411 44.91C152.051 44.74 151.711 44.59 151.401 44.46C151.091 44.37 150.811 44.48 150.581 44.79C150.341 45.1 150.161 45.54 150.041 46.11H149.051C149.111 45.11 149.161 43.88 149.191 42.44C149.221 41 149.241 39.08 149.241 36.7H150.231C150.421 38.39 150.761 39.89 151.271 41.2C151.771 42.5 152.451 43.52 153.321 44.26C154.181 45 155.271 45.37 156.591 45.37C157.121 45.37 157.641 45.26 158.141 45.04C158.641 44.82 159.061 44.46 159.391 43.96C159.721 43.46 159.881 42.81 159.881 42.03C159.881 40.65 159.431 39.5 158.541 38.59C157.651 37.68 156.511 36.69 155.131 35.62C154.131 34.8 153.181 34 152.281 33.2C151.391 32.4 150.661 31.52 150.091 30.56C149.531 29.6 149.241 28.51 149.241 27.29C149.241 25.88 149.621 24.69 150.371 23.71C151.121 22.74 152.121 22.01 153.361 21.52C154.601 21.03 155.931 20.79 157.341 20.79L157.331 20.78Z"/>
+        <path d="M177.851 20.93V41.41C177.851 42.73 178.081 43.62 178.531 44.09C178.981 44.56 179.761 44.8 180.861 44.8V45.79C180.261 45.76 179.381 45.72 178.201 45.67C177.021 45.62 175.821 45.6 174.601 45.6C173.381 45.6 172.141 45.62 170.881 45.67C169.621 45.72 168.681 45.76 168.061 45.79V44.8C169.161 44.8 169.941 44.56 170.391 44.09C170.841 43.62 171.071 42.72 171.071 41.41V26.58C171.071 25.17 170.861 24.12 170.431 23.45C170.011 22.78 169.211 22.44 168.051 22.44V21.45C169.051 21.54 170.031 21.59 170.971 21.59C172.291 21.59 173.521 21.54 174.671 21.43C175.821 21.32 176.871 21.16 177.851 20.94V20.93ZM174.181 9.29999C175.501 9.29999 176.541 9.61999 177.311 10.27C178.081 10.91 178.461 11.8 178.461 12.93C178.461 14.06 178.081 14.95 177.311 15.59C176.541 16.23 175.501 16.56 174.181 16.56C172.861 16.56 171.821 16.24 171.051 15.59C170.281 14.95 169.901 14.06 169.901 12.93C169.901 11.8 170.281 10.91 171.051 10.27C171.821 9.62999 172.861 9.29999 174.181 9.29999Z"/>
+        <path d="M193.341 20.78C195.631 20.78 197.641 21.2 199.371 22.05C201.101 22.9 202.451 24.26 203.421 26.15C204.391 28.03 204.881 30.53 204.881 33.64C204.881 36.75 204.391 39.24 203.421 41.1C202.451 42.97 201.101 44.33 199.371 45.17C197.641 46.02 195.631 46.44 193.341 46.44C191.051 46.44 189.131 46.02 187.381 45.17C185.631 44.32 184.271 42.97 183.281 41.1C182.291 39.23 181.801 36.75 181.801 33.64C181.801 30.53 182.291 28.04 183.281 26.15C184.271 24.27 185.631 22.9 187.381 22.05C189.121 21.2 191.111 20.78 193.341 20.78ZM193.341 21.73C192.081 21.73 191.031 22.66 190.191 24.53C189.341 26.4 188.921 29.43 188.921 33.64C188.921 37.85 189.341 40.87 190.191 42.73C191.041 44.58 192.091 45.51 193.341 45.51C194.591 45.51 195.691 44.58 196.521 42.73C197.351 40.88 197.771 37.85 197.771 33.64C197.771 29.43 197.351 26.4 196.521 24.53C195.691 22.66 194.631 21.73 193.341 21.73Z"/>
+        <path d="M223.611 20.78C224.931 20.78 226.001 20.94 226.841 21.27C227.671 21.6 228.321 22.05 228.791 22.61C229.291 23.21 229.661 23.98 229.901 24.92C230.141 25.86 230.251 27.13 230.251 28.73V41.39C230.251 42.71 230.481 43.6 230.931 44.07C231.381 44.54 232.161 44.78 233.261 44.78V45.77C232.661 45.74 231.771 45.7 230.581 45.65C229.391 45.6 228.211 45.58 227.051 45.58C225.891 45.58 224.691 45.6 223.541 45.65C222.391 45.7 221.521 45.74 220.931 45.77V44.78C221.871 44.78 222.531 44.54 222.911 44.07C223.291 43.6 223.471 42.7 223.471 41.39V26.75C223.471 25.97 223.391 25.28 223.231 24.7C223.071 24.12 222.791 23.66 222.381 23.33C221.971 23 221.361 22.84 220.541 22.84C219.721 22.84 218.921 23.08 218.211 23.55C217.501 24.02 216.941 24.67 216.521 25.5C216.101 26.33 215.881 27.27 215.881 28.3V41.39C215.881 42.71 216.081 43.6 216.471 44.07C216.861 44.54 217.511 44.78 218.421 44.78V45.77C217.861 45.74 217.031 45.7 215.951 45.65C214.871 45.6 213.741 45.58 212.581 45.58C211.421 45.58 210.161 45.6 208.911 45.65C207.651 45.7 206.711 45.74 206.091 45.77V44.78C207.191 44.78 207.971 44.54 208.421 44.07C208.871 43.6 209.101 42.7 209.101 41.39V26.56C209.101 25.15 208.891 24.1 208.461 23.43C208.041 22.76 207.241 22.42 206.081 22.42V21.43C207.081 21.52 208.061 21.57 209.001 21.57C210.321 21.57 211.551 21.52 212.701 21.41C213.851 21.3 214.901 21.14 215.881 20.92V25.16C216.661 23.56 217.731 22.43 219.081 21.77C220.431 21.11 221.941 20.78 223.601 20.78H223.611Z"/>
+        <path d="M242.621 20.78C243.941 20.78 245.091 20.94 246.081 21.27C247.071 21.6 247.781 21.92 248.221 22.23C249.291 22.95 249.951 22.48 250.201 20.82H251.191C251.131 21.7 251.081 22.77 251.051 24.05C251.021 25.32 251.001 27.01 251.001 29.11H250.011C249.851 27.95 249.551 26.8 249.121 25.67C248.681 24.54 248.041 23.61 247.211 22.89C246.381 22.17 245.301 21.81 243.991 21.81C243.081 21.81 242.311 22.07 241.681 22.59C241.051 23.11 240.741 23.85 240.741 24.83C240.741 25.81 241.021 26.6 241.591 27.3C242.151 28.01 242.881 28.68 243.781 29.32C244.671 29.96 245.611 30.65 246.581 31.37C247.621 32.15 248.561 32.93 249.401 33.7C250.251 34.47 250.921 35.31 251.421 36.22C251.921 37.13 252.171 38.21 252.171 39.47C252.171 40.88 251.761 42.11 250.951 43.17C250.131 44.22 249.061 45.03 247.731 45.59C246.401 46.15 244.911 46.44 243.281 46.44C242.341 46.44 241.501 46.35 240.761 46.16C240.021 45.97 239.391 45.74 238.851 45.45C238.441 45.26 238.061 45.08 237.701 44.91C237.341 44.74 237.001 44.59 236.691 44.46C236.381 44.37 236.101 44.48 235.871 44.79C235.631 45.1 235.451 45.54 235.331 46.11H234.341C234.401 45.11 234.451 43.88 234.481 42.44C234.511 41 234.531 39.08 234.531 36.7H235.521C235.711 38.39 236.051 39.89 236.561 41.2C237.061 42.5 237.741 43.52 238.611 44.26C239.471 45 240.561 45.37 241.881 45.37C242.411 45.37 242.931 45.26 243.431 45.04C243.931 44.82 244.351 44.46 244.681 43.96C245.011 43.46 245.171 42.81 245.171 42.03C245.171 40.65 244.721 39.5 243.831 38.59C242.941 37.68 241.801 36.69 240.421 35.62C239.411 34.8 238.471 34 237.571 33.2C236.681 32.4 235.951 31.52 235.381 30.56C234.821 29.6 234.531 28.51 234.531 27.29C234.531 25.88 234.911 24.69 235.661 23.71C236.411 22.74 237.411 22.01 238.651 21.52C239.891 21.03 241.221 20.79 242.631 20.79L242.621 20.78Z"/>
+      </g>
+    </defs>
+  </svg>
+
+
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor-dot"><svg viewBox="0 0 62 63" aria-hidden="true"><use href="#il-mark"/></svg></span><span class="cursor-ring"><em class="cursor-label"></em></span></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="Infusions Lab home">
+        <svg viewBox="0 0 253 63" aria-hidden="true"><use href="#il-mark"/><use href="#il-word"/></svg>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#programs">Programs <span class="caret-d">▾</span></a>
+        <a href="#results">Results</a>
+        <a href="#team">About <span class="caret-d">▾</span></a>
+        <a href="#insights">Insights</a>
+        <a class="nav-pill" href="#readiness">AI Readiness Check</a>
+      </nav>
+      <div class="header-actions">
+        <span class="status mono"><i></i>Accepting Q1 cohorts</span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme" data-cursor="Theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm" href="#contact">Book a Call</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top">
+      <div class="hero-card">
+        <div class="hero-media" aria-hidden="true"><div class="hero-photo"></div></div>
+        <div class="hero-ascii" aria-hidden="true">
+          <div class="hero-3d" id="hero3d"></div>
+          <pre class="ascii ascii-trail" data-ascii="hero-trail"></pre>
+          <pre class="ascii ascii-core" data-ascii="hero-core"></pre>
+        </div>
+        <div class="hero-inner">
+          <p class="eyebrow" data-hero="0"><span class="n">(00)</span>Workforce transformation consultants</p>
+          <h1 class="hero-title">
+            <span class="line"><span class="hl" data-hero="1">Build AI-ready teams</span><i class="accent-line"></i></span>
+            <span class="line"><span class="hl" data-hero="2">that deliver on strategy<span class="dot">.</span></span></span>
+          </h1>
+          <p class="lead" data-hero="3">Capability programs in AI adoption, leadership and culture for HR, L&amp;D and operations leaders. Designed to stick, with results you can measure.</p>
+          <div class="hero-ctas" data-hero="4">
+            <a class="btn btn-primary btn-lg magnetic" href="#contact">Book a Discovery Call</a>
+            <a class="btn btn-icon btn-primary magnetic" href="#contact" aria-label="Book a discovery call"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="link-u" href="#readiness">Take the AI Readiness Check <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-meta mono" data-hero="5">For HR, L&amp;D &amp; ops leaders &nbsp;/&nbsp; 7 programs &nbsp;/&nbsp; On-site or remote</p>
+        </div>
+        <div class="hero-tabs" data-hero="6" role="tablist" aria-label="Featured programs">
+          <button class="hero-tab is-active" role="tab" aria-selected="true"><span class="k">01&nbsp; AI adoption</span><span class="v">From AI tools bought to AI tools used.</span><i class="bar"></i></button>
+          <button class="hero-tab" role="tab" aria-selected="false"><span class="k">02&nbsp; Leadership</span><span class="v">Managers who lead with confidence.</span><i class="bar"></i></button>
+          <button class="hero-tab" role="tab" aria-selected="false"><span class="k">03&nbsp; Culture</span><span class="v">The environment your strategy needs.</span><i class="bar"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CLIENTS ===================== -->
+    <section class="section clients alt" id="clients" aria-labelledby="clients-title">
+      <div class="container clients-head" data-reveal>
+        <h2 class="display-xl" id="clients-title">Clients<span class="dot">.</span></h2>
+        <p class="clients-tag"><i class="sq"></i><span>Proud to work with teams that take capability seriously.</span></p>
+      </div>
+      <div class="marquee" data-reveal data-cursor="Pause">
+        <div class="marquee-row" data-dir="left">
+          <div class="marquee-track">
+            <article class="client"><img class="client-logo" src="assets/img/logos/bank.svg" alt="" width="32" height="32"><span class="client-type">Private bank</span><p>AI adoption for 300 branch staff.</p><a class="client-arrow" href="#cases" aria-label="Read the case study">→</a></article>
+            <article class="client"><img class="client-logo" src="assets/img/logos/garments.svg" alt="" width="24" height="24"><span class="client-type">Garments exporter</span><p>Leadership program for 120 line supervisors.</p><a class="client-arrow" href="#cases" aria-label="Read the case study">→</a></article>
+            <article class="client"><img class="client-logo" src="assets/img/logos/saas.svg" alt="" width="24" height="24"><span class="client-type">B2B SaaS company</span><p>Sales and negotiation for a 40-person team.</p><a class="client-arrow" href="#cases" aria-label="Read the case study">→</a></article>
+            <article class="client"><img class="client-logo" src="assets/img/logos/telecom.svg" alt="" width="24" height="24"><span class="client-type">Telecom operator</span><p>A feedback culture for customer operations.</p></article>
+            <article class="client"><img class="client-logo" src="assets/img/logos/fmcg.svg" alt="" width="25" height="24"><span class="client-type">FMCG distributor</span><p>Negotiation skills across 6 regions.</p></article>
+          </div>
+        </div>
+        <div class="marquee-row offset" data-dir="right">
+          <div class="marquee-track">
+            <article class="client"><img class="client-logo" src="assets/img/logos/microfinance.svg" alt="" width="24" height="24"><span class="client-type">Microfinance institution</span><p>Cybersecurity readiness for 900 field officers.</p></article>
+            <article class="client"><img class="client-logo" src="assets/img/logos/pharma.svg" alt="" width="35" height="24"><span class="client-type">Pharmaceutical company</span><p>Culture design after a merger.</p></article>
+            <article class="client"><img class="client-logo" src="assets/img/logos/insurance.svg" alt="" width="24" height="24"><span class="client-type">Insurance company</span><p>AI policy and prompt training for underwriters.</p><a class="client-arrow" href="#cases" aria-label="Read more">→</a></article>
+            <article class="client"><img class="client-logo" src="assets/img/logos/startup-1.svg" alt="" width="41" height="24"><span class="client-type">Tech startup</span><p>A Start-Stop-Continue rhythm for product teams.</p></article>
+            <article class="client"><img class="client-logo" src="assets/img/logos/startup-2.svg" alt="" width="24" height="24"><span class="client-type">Tech startup</span><p>A Start-Stop-Continue rhythm for product teams.</p></article>
+          </div>
+        </div>
+      </div>
+      <p class="container drag-hint" data-reveal>← Drag to explore →</p>
+    </section>
+
+    <!-- ===================== PROGRAMS ===================== -->
+    <section class="section" id="programs" aria-labelledby="programs-title">
+      <div class="container">
+        <header class="section-head split" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="n">(01)</span>Our programs</p>
+            <h2 class="display" id="programs-title">Seven focused capability programs</h2>
+            <p class="lead">Each program combines learning, application and tools, so new habits stick after the sessions end.</p>
+          </div>
+          <p class="mono meta-right">07 programs / designed to stick</p>
+        </header>
+        <div class="prog-grid" data-stagger>
+          <a class="prog-card is-active" href="#finder" data-reveal data-cursor="Explore"><div class="iso" data-scene="0"></div><span class="prog-num">//001</span><span class="badge">Flagship</span><h3>AI Adoption</h3><p>Move your team from AI tools bought to AI tools used, with policies and prompts built around real work.</p><span class="prog-link">Explore program ↗</span><span class="prog-tag">From tools bought to tools used</span></a>
+          <a class="prog-card" href="#finder" data-reveal data-cursor="Explore"><div class="iso" data-scene="1"></div><span class="prog-num">//002</span><h3>Organizational Culture Design</h3><p>Design the environment your strategy needs, so the right behaviour becomes the easy one.</p><span class="prog-link">Explore program ↗</span><span class="prog-tag">Design the environment</span></a>
+          <a class="prog-card" href="#finder" data-reveal data-cursor="Explore"><div class="iso" data-scene="2"></div><span class="prog-num">//003</span><h3>Leadership Foundations</h3><p>Equip new and mid-level managers to set direction, delegate and coach with confidence.</p><span class="prog-link">Explore program ↗</span><span class="prog-tag">Lead with confidence</span></a>
+          <a class="prog-card" href="#finder" data-reveal data-cursor="Explore"><div class="iso" data-scene="3"></div><span class="prog-num">//004</span><h3>Sales &amp; Negotiation Mastery</h3><p>Structured discovery, value framing and negotiation drills that protect margin.</p><span class="prog-link">Explore program ↗</span><span class="prog-tag">Win on value, not discount</span></a>
+          <a class="prog-card" href="#finder" data-reveal data-cursor="Explore"><div class="iso" data-scene="4"></div><span class="prog-num">//005</span><h3>Feedback &amp; Conflict Resolution</h3><p>Turn tension into honest, useful conversations that move work forward.</p><span class="prog-link">Explore program ↗</span><span class="prog-tag">Honest, useful conversations</span></a>
+          <a class="prog-card" href="#finder" data-reveal data-cursor="Explore"><div class="iso" data-scene="5"></div><span class="prog-num">//006</span><h3>Cybersecurity Readiness</h3><p>Practical habits that make every employee a line of defence, not a risk.</p><span class="prog-link">Explore program ↗</span><span class="prog-tag">Every employee a defence</span></a>
+          <a class="prog-card" href="#finder" data-reveal data-cursor="Explore"><div class="iso" data-scene="6"></div><span class="prog-num">//007</span><h3>Start-Stop-Continue Framework</h3><p>A simple review rhythm that helps teams reflect, decide and change course.</p><span class="prog-link">Explore program ↗</span><span class="prog-tag">Reflect, decide, change</span></a>
+          <a class="prog-card prog-finder" href="#finder" data-reveal data-cursor="Find"><div class="iso" data-scene="7"></div><span class="prog-num">//008</span><h3>Not sure which one fits?</h3><p>Pick your biggest challenge and get a matched program in 30 seconds.</p><span class="btn btn-primary">Find my program ↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROCESS ===================== -->
+    <section class="section process alt" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head row" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow-dark-only"><span class="n">(02)</span>How we work</p>
+            <h2 class="display-xl two-tone" id="process-title">How we work<br><span>(Step by step)</span></h2>
+          </div>
+          <div class="arrows">
+            <button class="arrow" data-prev="process" aria-label="Previous step"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="arrow arrow-dark" data-next="process" aria-label="Next step"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </header>
+      </div>
+      <div class="track-wrap">
+        <ol class="track steps" data-track="process" data-cursor="Drag">
+          <li class="step is-active" data-reveal><div class="step-top"><h3>Diagnose</h3><span class="when">Week 0</span></div><p>Interviews and a short survey find the real capability gap, and set the baseline we measure against.</p><span class="chip"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></span></li>
+          <li class="step" data-reveal><div class="step-top"><h3>Design</h3><span class="when">Week 1</span></div><p>A program shaped around your roles, tools and goals, with clear success metrics agreed up front.</p><span class="chip"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10"/></svg></span></li>
+          <li class="step" data-reveal><div class="step-top"><h3>Deliver</h3><span class="when">Weeks 2–6</span></div><p>Interactive sessions, on-site or remote, led by practitioners who have done the work.</p><span class="chip"><svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.3"/><path d="M16 14.6c2.3.1 4 1.4 4.5 4.4"/></svg></span></li>
+          <li class="step" data-reveal><div class="step-top"><h3>Embed</h3><span class="when">Weeks 6–8</span></div><p>Tools, nudges and manager guides so new habits stick after the sessions end.</p><span class="chip"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/></svg></span></li>
+          <li class="step" data-reveal><div class="step-top"><h3>Measure</h3><span class="when">Week 8</span></div><p>Before-and-after metrics, reported to your leadership in a one-page impact summary.</p><span class="chip"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><rect x="6" y="12" width="3" height="6"/><rect x="11" y="8" width="3" height="10"/><rect x="16" y="5" width="3" height="13"/></svg></span></li>
+        </ol>
+      </div>
+      <div class="timeline">
+        <span class="timeline-line"><i></i></span>
+        <div class="container timeline-pills" data-pills="process">
+          <button class="pill is-active" data-go="0">01</button>
+          <div class="pill-group">
+            <button class="pill" data-go="1">02</button><button class="pill" data-go="2">03</button><button class="pill" data-go="3">04</button><button class="pill" data-go="4">05</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESULTS ===================== -->
+    <section class="section" id="results" aria-labelledby="results-title">
+      <div class="container results">
+        <div class="results-copy" data-reveal>
+          <p class="eyebrow"><span class="n">(03)</span>Results</p>
+          <h2 class="display" id="results-title">Turn training into measurable change</h2>
+          <p class="lead">Every program ends with before-and-after metrics your leadership can see: adoption, behavior and business results, not just attendance.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#cases">See case studies</a>
+            <a class="btn btn-icon btn-dark" href="#cases" aria-label="See case studies"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="link-plain" href="#cases">Watch a session</a>
+          </div>
+          <div class="trusted">
+            <p>Trusted by teams at</p>
+            <div class="trusted-grid"><span>Client logo</span><span>Client logo</span><span>Client logo</span><span>Client logo</span><span>Client logo</span><span>Client logo</span></div>
+          </div>
+          <div class="log mono" aria-label="How results are measured">
+            <p class="log-cmd">$ infusions report --last-cohort</p>
+            <p>&gt; baseline captured ......... week 0</p>
+            <p>&gt; program delivered ......... weeks 1–6</p>
+            <p class="hl">&gt; impact measured ........... week 8</p>
+          </div>
+        </div>
+        <div class="collage" data-reveal>
+          <div class="tile tile-red">
+            <div class="avatars"><img src="assets/img/avatar-1.webp" alt=""><img src="assets/img/avatar-2.webp" alt=""><img src="assets/img/avatar-3.webp" alt=""></div>
+            <span class="tile-k mono">[ Joined the programs ]</span>
+            <strong class="tile-num"><span data-count="2400" data-format="comma">0</span>+</strong>
+            <span class="tile-sub">professionals trained across <b data-count="38">0</b> companies</span>
+          </div>
+          <div class="tile tile-growth">
+            <span class="tile-k">Measurable<br>growth</span>
+            <span class="tile-pct mono">+<span data-count="34">0</span>%</span>
+            <div class="bars"><i style="--h:30%"></i><i style="--h:52%"></i><i style="--h:74%"></i><i style="--h:100%"></i></div>
+          </div>
+          <figure class="photo tile-photo-a"><img src="assets/img/results-a.webp" alt="Participant listening during a session" loading="lazy"></figure>
+          <figure class="photo tile-photo-b"><img src="assets/img/results-b.webp" alt="Team workshop in progress" loading="lazy"></figure>
+          <div class="chip-stat" style="--i:0"><span class="mono"><i></i>Weekly AI usage</span><strong><span data-count="72">0</span>%</strong></div>
+          <div class="chip-stat" style="--i:1"><span class="mono"><i></i>Average rating</span><strong><span data-count="4.8" data-decimals="1">0</span>/5</strong></div>
+          <div class="chip-stat" style="--i:2"><span class="mono"><i></i>Companies served</span><strong><span data-count="38">0</span></strong></div>
+          <a class="watch" href="#cases" aria-label="Watch a session" data-cursor="Play">
+            <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="ringPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#ringPath">WATCH A SESSION • WATCH A SESSION • </textPath></text></svg>
+            <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CASE STUDIES ===================== -->
+    <section class="section" id="cases" aria-labelledby="cases-title">
+      <div class="container">
+        <header class="section-head row" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="n">(04)</span>Case studies</p>
+            <h2 class="display" id="cases-title">Proof from real engagements</h2>
+          </div>
+          <a class="link-u" href="#cases">View all case studies →</a>
+        </header>
+        <div class="cases" data-stagger>
+          <article class="case" data-reveal data-cursor="Read">
+            <div class="case-top"><span class="tag">Banking · AI adoption</span><a class="round" href="#contact" aria-label="Read case study">↗</a></div>
+            <h3>How a private bank got 300 staff using AI every week</h3>
+            <figure class="photo"><img src="assets/img/case-1.webp" alt="Bank team in an AI adoption session" loading="lazy"></figure>
+          </article>
+          <article class="case case-featured" data-reveal data-cursor="Read">
+            <img class="mask-photo" src="assets/img/case-featured.webp" alt="" loading="lazy">
+            <div class="case-bottom">
+              <span class="tag">Featured · Leadership</span>
+              <h3>A bench of first-line managers at a 4,000-person garments exporter</h3>
+            </div>
+            <a class="round round-light" href="#contact" aria-label="Read case study">↗</a>
+          </article>
+          <article class="case" data-reveal data-cursor="Read">
+            <div class="case-top"><span class="tag">Technology · Sales</span><a class="round" href="#contact" aria-label="Read case study">↗</a></div>
+            <h3>A SaaS sales team lifted its win rate by 23% in one quarter</h3>
+            <figure class="photo"><img src="assets/img/case-3.webp" alt="Sales team workshop" loading="lazy"></figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INDUSTRIES ===================== -->
+    <section class="section industries alt" id="industries" aria-labelledby="ind-title">
+      <div class="rail" aria-hidden="true"><i class="rail-active"></i></div>
+      <div class="container ind">
+        <div class="ind-copy" data-reveal>
+          <p class="eyebrow"><span class="n">(05)</span>Industries</p>
+          <h2 class="display" id="ind-title">Programs shaped to your sector<span class="dot">.</span></h2>
+          <p class="lead">Same proven programs, rebuilt around the language, risks and roles of your industry.</p>
+          <div class="stack-ctas">
+            <a class="btn btn-primary" href="#contact">Book a Discovery Call ↗</a>
+            <a class="btn btn-outline" href="#cases">See sector case studies ↗</a>
+          </div>
+          <p class="footnote"><i class="sq"></i>38 companies across 4 sectors.</p>
+        </div>
+        <div class="ind-grid" data-stagger>
+          <article class="ind-card tall" data-reveal><div class="ind-text"><span class="ind-n">01</span><h3>Banking &amp; Finance</h3><p>Compliance-heavy, high-volume teams. AI adoption with clear policy, plus cybersecurity readiness for every branch.</p><div class="ind-meta"><span class="round">↗</span><span class="mono">12 clients</span></div></div><div class="ind-visual" data-visual="tall"><div class="glass3d" data-glass="tall"><img src="assets/img/glass.webp" alt="" loading="lazy"></div></div></article>
+          <article class="ind-card wide" data-reveal><div class="ind-text"><span class="ind-n">02</span><h3>Garments &amp; Manufacturing</h3><p>Large frontline workforces. Leadership foundations for line supervisors and a feedback culture on the floor.</p><div class="ind-meta"><span class="round">↗</span><span class="mono">10 clients</span></div></div><div class="ind-visual" data-visual="wide"><div class="glass3d" data-glass="wide"><img src="assets/img/glass.webp" alt="" loading="lazy"></div></div></article>
+          <article class="ind-card" data-reveal><div class="ind-text"><span class="ind-n">03</span><h3>Technology &amp; Telecom</h3><p>Fast-scaling teams. Sales mastery and AI workflows that keep pace with growth.</p><div class="ind-meta"><span class="round">↗</span><span class="mono">9 clients</span></div></div><div class="ind-visual" data-visual="small-a"></div></article>
+          <article class="ind-card" data-reveal><div class="ind-text"><span class="ind-n">04</span><h3>FMCG &amp; Retail</h3><p>Distributed sales forces. Negotiation skills and manager habits that travel across regions.</p><div class="ind-meta"><span class="round">↗</span><span class="mono">7 clients</span></div></div><div class="ind-visual" data-visual="small-b"></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TEAM ===================== -->
+    <section class="section team alt" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="founder">
+          <div class="founder-copy" data-reveal>
+            <p class="eyebrow" id="team-title"><span class="n">(06)</span>Our facilitators</p>
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <blockquote class="founder-quote">We built Infusions Lab because training should change how people work on Monday, <span>not just how they feel on Friday. Every program is led by the people who designed it.</span></blockquote>
+            <div class="signature">
+              <div><strong>Neulas Rahman</strong><span>Founder &amp; Lead Facilitator</span></div>
+              <i></i>
+              <span class="sig" aria-hidden="true">Nusal</span>
+              <a class="li-icon" href="#team" aria-label="Neulas Rahman on LinkedIn"><img src="assets/img/linkedin.svg" alt=""></a>
+            </div>
+          </div>
+          <figure class="portrait founder-photo reveal-mask" data-reveal><img src="assets/img/founder.webp" alt="Neulas Rahman, founder of Infusions Lab" loading="lazy"></figure>
+        </div>
+        <div class="people" data-stagger>
+          <article class="person" data-reveal><figure class="portrait"><img src="assets/img/team-1.webp" alt="Arif Hossain" loading="lazy"></figure><div class="person-meta"><div><h3>Arif Hossain</h3><p>AI Adoption Lead</p></div><a class="li-icon" href="#team" aria-label="Arif Hossain on LinkedIn"><img src="assets/img/linkedin.svg" alt=""></a></div></article>
+          <article class="person" data-reveal><figure class="portrait"><img src="assets/img/team-2.webp" alt="Sara Ahmed" loading="lazy"></figure><div class="person-meta"><div><h3>Sara Ahmed</h3><p>Leadership Coach</p></div><a class="li-icon" href="#team" aria-label="Sara Ahmed on LinkedIn"><img src="assets/img/linkedin.svg" alt=""></a></div></article>
+          <article class="person" data-reveal><figure class="portrait"><img src="assets/img/team-3.webp" alt="Tanvir Kabir" loading="lazy"></figure><div class="person-meta"><div><h3>Tanvir Kabir</h3><p>Sales &amp; Negotiation Trainer</p></div><a class="li-icon" href="#team" aria-label="Tanvir Kabir on LinkedIn"><img src="assets/img/linkedin.svg" alt=""></a></div></article>
+          <article class="person" data-reveal><figure class="portrait"><img src="assets/img/team-4.webp" alt="Maya Chowdhury" loading="lazy"></figure><div class="person-meta"><div><h3>Maya Chowdhury</h3><p>Culture &amp; Change Consultant</p></div><a class="li-icon" href="#team" aria-label="Maya Chowdhury on LinkedIn"><img src="assets/img/linkedin.svg" alt=""></a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="section testimonials alt" id="testimonials" aria-labelledby="t-title">
+      <div class="container">
+        <header data-reveal>
+          <p class="eyebrow"><span class="n">(07)</span>Testimonials</p>
+          <h2 class="display-xl" id="t-title">Hear it from the<br>teams we train<span class="dot">.</span></h2>
+        </header>
+        <div class="t-controls" data-reveal>
+          <span class="mono t-count" data-counter="quotes">01 / 05</span>
+          <div class="arrows">
+            <button class="arrow" data-prev="quotes" aria-label="Previous quote"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="arrow" data-next="quotes" aria-label="Next quote"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="track-wrap">
+        <ul class="track quotes" data-track="quotes" data-cursor="Drag">
+          <li class="quote q1"><i class="qdot"></i><span class="qtag">AI adoption</span><p>“The team went from curious to confident with AI in six weeks. Usage is still growing months later.”</p><footer><strong>Head of HR</strong><span>Private bank</span></footer><svg class="qmark" viewBox="0 0 62 63"><use href="#il-mark"/></svg></li>
+          <li class="quote q2"><i class="qdot"></i><span class="qtag">Leadership</span><p>“Our new supervisors finally share a language for feedback. Fewer escalations reach my desk now.”</p><footer><strong>Chief Operating Officer</strong><span>Garments exporter</span></footer><svg class="qmark" viewBox="0 0 62 63"><use href="#il-mark"/></svg></li>
+          <li class="quote q3"><i class="qdot"></i><span class="qtag">Sales &amp; negotiation</span><p>“Win rate up 23% in one quarter. The negotiation drills paid for the program twice over.”</p><footer><strong>Sales Director</strong><span>B2B SaaS company</span></footer><svg class="qmark" viewBox="0 0 62 63"><use href="#il-mark"/></svg></li>
+          <li class="quote q4"><i class="qdot"></i><span class="qtag">Feedback &amp; conflict</span><p>“Practical, not theoretical. Every session ended with something we used the next morning.”</p><footer><strong>L&amp;D Manager</strong><span>Telecom operator</span></footer><svg class="qmark" viewBox="0 0 62 63"><use href="#il-mark"/></svg></li>
+          <li class="quote q5"><i class="qdot"></i><span class="qtag">Cybersecurity</span><p>“Phishing reports are up and incidents are down. Our field officers spot risks before IT does.”</p><footer><strong>Head of Information Security</strong><span>Microfinance institution</span></footer><svg class="qmark" viewBox="0 0 62 63"><use href="#il-mark"/></svg></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== AI READINESS ===================== -->
+    <section class="section" id="readiness" aria-labelledby="ar-title">
+      <div class="container">
+        <div class="readiness" data-reveal>
+          <canvas class="fluid" id="fluid" aria-hidden="true"></canvas>
+          <div class="ar-copy">
+            <p class="eyebrow eyebrow-light"><span class="n">(08)</span>Free · 5 minutes</p>
+            <h2 class="display" id="ar-title">How AI-ready is your team?</h2>
+            <p class="lead">Answer 12 questions on tools, skills, policy and use cases. See your score instantly and get a full PDF report by email.</p>
+            <a class="btn btn-primary" href="#contact">Start the assessment</a>
+            <p class="mono ar-meta">12 questions / 5 minutes / PDF report</p>
+          </div>
+          <div class="terminal" id="terminal">
+            <div class="term-bar"><i></i><i></i><i></i><span class="mono">infusions — ai-readiness</span></div>
+            <div class="term-body">
+              <p class="q-head">Question 3 of 12</p>
+              <span class="q-progress"><i></i></span>
+              <p class="mono term-line" data-type="$ infusions assess --team"></p>
+              <p class="mono term-line dim" data-type="> question 03/12"></p>
+              <p class="mono term-line acc" id="termBar">[######..................] 25%</p>
+              <p class="term-q">How often does your team use AI tools in its daily work?</p>
+              <div class="term-opts" role="radiogroup" aria-label="Sample question">
+                <button class="opt" role="radio" aria-checked="false"><span class="box"></span>Rarely or never</button>
+                <button class="opt is-on" role="radio" aria-checked="true"><span class="box"></span>A few people, now and then</button>
+                <button class="opt" role="radio" aria-checked="false"><span class="box"></span>Most people, every week</button>
+                <button class="opt" role="radio" aria-checked="false"><span class="box"></span>It is built into our workflows</button>
+              </div>
+              <p class="mono dim term-foot">&gt; press enter to continue<span class="caret">_</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROGRAM FINDER ===================== -->
+    <section class="section finder-sec" id="finder" aria-labelledby="finder-title">
+      <div class="container">
+        <header class="finder-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="n">(09)</span>Program finder calculator</p>
+            <h2 class="display" id="finder-title">What is holding your team back?</h2>
+            <p class="lead">Answer two quick questions and get the program that fits, in seconds.</p>
+          </div>
+          <div class="steps-ind"><span class="mono">Step <b id="stepNum">1</b> of 2</span><i class="on"></i><i id="step2bar"></i></div>
+        </header>
+        <div class="finder-body" data-reveal>
+          <div class="finder-q">
+            <p class="q-label">1. Pick your biggest challenge</p>
+            <div class="tiles" role="radiogroup" aria-label="Biggest challenge" id="tiles"></div>
+            <p class="q-label">2. Tell us about your team</p>
+            <div class="segs">
+              <div><span class="seg-label">Team size</span><div class="seg" data-seg="size"><button>1–20</button><button class="is-on">21–100</button><button>100+</button></div></div>
+              <div><span class="seg-label">Delivery</span><div class="seg" data-seg="delivery"><button class="is-on">On-site</button><button>Remote</button><button>Hybrid</button></div></div>
+            </div>
+          </div>
+          <aside class="match" aria-live="polite">
+            <p class="match-k">Your match</p>
+            <h3 class="match-title" id="matchTitle">AI Adoption</h3>
+            <div class="meter"><span>Match</span><b id="matchPct">94%</b><i><em id="matchBar" style="width:94%"></em></i></div>
+            <p class="match-sub">Why it fits</p>
+            <ul class="why" id="matchWhy"></ul>
+            <p class="match-meta" id="matchMeta"></p>
+            <a class="btn btn-primary btn-block" href="#contact">See the program ↗</a>
+            <a class="btn btn-ghost-light btn-block" href="#contact">Book a call about this</a>
+            <p class="also" id="matchAlso"></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INSIGHTS ===================== -->
+    <section class="section" id="insights" aria-labelledby="in-title">
+      <div class="container">
+        <header class="section-head center" data-reveal>
+          <p class="eyebrow pill-eyebrow"><span class="n">(10)</span>Insights &amp; articles</p>
+          <h2 class="display" id="in-title">Ideas and practical guidance<br>for AI-era teams</h2>
+        </header>
+        <div class="articles" data-stagger>
+          <article class="article" data-reveal data-cursor="Read"><figure class="photo"><img src="assets/img/insight-1.webp" alt="Team using AI tools at work" loading="lazy"></figure><div class="article-body"><p class="article-meta"><b>AI adoption</b> · 6 min read</p><h3>Why most AI rollouts stall after the licences are bought</h3><div class="article-foot"><span>Read more</span><span class="round round-accent">↗</span></div></div></article>
+          <article class="article" data-reveal data-cursor="Read"><figure class="photo"><img src="assets/img/insight-2.webp" alt="New manager coaching a colleague" loading="lazy"></figure><div class="article-body"><p class="article-meta"><b>Leadership</b> · 5 min read</p><h3>Five habits of first-time managers who succeed</h3><div class="article-foot"><span>Read more</span><span class="round round-accent">↗</span></div></div></article>
+          <article class="article" data-reveal data-cursor="Read"><figure class="photo"><img src="assets/img/insight-3.webp" alt="Team running a retrospective" loading="lazy"></figure><div class="article-body"><p class="article-meta"><b>Culture</b> · 4 min read</p><h3>Running a Start-Stop-Continue review that changes something</h3><div class="article-foot"><span>Read more</span><span class="round round-accent">↗</span></div></div></article>
+        </div>
+        <div class="center-cta" data-reveal><a class="btn btn-outline" href="#insights">View all insights ↗</a></div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact alt" id="contact" aria-labelledby="ct-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="n">(11)</span>Contact</p>
+          <h2 class="display-xl" id="ct-title">Ready to transform your workforce?</h2>
+          <p class="lead">Book a 30-minute discovery call, or send us a note and we will reply within one business day.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#contact">Book a Discovery Call</a>
+            <a class="btn btn-outline" href="https://wa.me/8801711000000">Chat on WhatsApp</a>
+          </div>
+          <ul class="direct">
+            <li><span>Email</span><a href="mailto:hello@infusionslab.io">hello@infusionslab.io</a></li>
+            <li><span>Phone</span><a href="tel:+8801711000000">+880 1711 000 000</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/8801711000000">+880 1711 000 000</a></li>
+            <li><span>Office</span><a href="https://maps.google.com/?q=House+11%2FB+Road+30+Gulshan+1+Dhaka">House 11/B, Road 30, Gulshan 1, Dhaka</a></li>
+            <li><span>LinkedIn</span><a href="#contact">linkedin.com/company/infusionslab</a></li>
+          </ul>
+        </div>
+        <form class="form" data-reveal novalidate>
+          <p class="form-title">Send an enquiry</p>
+          <label>Full name<input name="name" autocomplete="name" placeholder="Your name" required></label>
+          <label>Work email<input name="email" type="email" autocomplete="email" placeholder="name@company.com" required></label>
+          <label>Company<input name="company" autocomplete="organization" placeholder="Company name"></label>
+          <label>Program of interest
+            <select name="program"><option>AI Adoption</option><option>Organizational Culture Design</option><option>Leadership Foundations</option><option>Sales &amp; Negotiation Mastery</option><option>Feedback &amp; Conflict Resolution</option><option>Cybersecurity Readiness</option><option>Start-Stop-Continue Framework</option><option>Not sure yet</option></select>
+          </label>
+          <label>Message<textarea name="message" rows="4" placeholder="Tell us about your team and goals"></textarea></label>
+          <label class="check"><input type="checkbox" required> I agree to the privacy policy. Enquiries go to our team and the CRM; we reply within one business day.</label>
+          <button class="btn btn-primary btn-block" type="submit">Send enquiry</button>
+          <p class="form-ok" role="status" hidden>Thanks. We will be in touch within one business day.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <form class="news" novalidate>
+        <p class="news-title">Get one practical idea a month.</p>
+        <input aria-label="Name" placeholder="Name">
+        <input aria-label="Work email" type="email" placeholder="Work email">
+        <div class="news-row"><button class="btn-flat" type="submit">Subscribe</button><button class="btn-flat sq" type="button" aria-label="More options">+</button></div>
+        <p class="news-note">Unsubscribe anytime.</p>
+        <p class="news-ok mono" role="status" hidden>&gt; subscribed. see you next month_</p>
+        <ul class="status-lines mono">
+          <li><i></i>Now enrolling Q1 2027 cohorts.</li>
+          <li><i></i>Free AI readiness check. 5 minutes.</li>
+        </ul>
+      </form>
+      <nav class="f-nav mono" aria-label="Footer">
+        <div><p class="f-h">Quick Links</p><ul><li><a href="#top">Home</a></li><li><a href="#results">Results</a></li><li><a href="#team">About</a></li><li><a href="#insights">Insights</a></li><li><a href="#readiness">AI readiness check</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div><p class="f-h">Programs</p><ul class="small"><li>AI adoption</li><li>Culture design</li><li>Leadership</li><li>Sales &amp; negotiation</li><li>Feedback &amp; conflict</li><li>Cybersecurity</li><li>Start-stop-continue</li></ul></div>
+      </nav>
+      <div class="f-contact">
+        <a href="mailto:hello@infusionslab.io">hello@infusionslab.io</a>
+        <a href="tel:+8801711000000">+880 1711 000 000</a>
+        <a href="https://wa.me/8801711000000">Chat on WhatsApp</a>
+        <span class="gap"></span>
+        <a href="#footer">Privacy Policy</a>
+        <a href="#footer">Terms of Use</a>
+        <span class="gap"></span>
+        <a class="social mono" href="#footer"><img src="assets/img/linkedin.svg" alt="">linkedin</a>
+        <a class="social mono" href="#footer"><img src="assets/img/facebook.svg" alt="">facebook</a>
+      </div>
+    </div>
+    <div class="footer-art" aria-hidden="true">
+      <pre class="ascii ascii-trail" data-ascii="foot-trail"></pre>
+      <pre class="ascii ascii-core" data-ascii="foot-core"></pre>
+    </div>
+    <div class="copyright"><p>© <span id="year">2026</span><br>Infusions Lab.<br>Built for execution.</p></div>
+    <svg class="giant-word" viewBox="63 8 190 39" aria-hidden="true"><defs><linearGradient id="gw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A31E27"/><stop offset="1" stop-color="#A31E27" stop-opacity="0"/></linearGradient><mask id="gwm"><use href="#il-word" style="color:#fff"/></mask></defs><rect x="63" y="8" width="190" height="39" fill="url(#gw)" mask="url(#gwm)"/></svg>
+  </footer>
+
+  <!-- Floating chat assistant -->
+  <div class="chat" id="chat" data-state="closed">
+    <div class="chat-teaser" id="chatTeaser" role="status" hidden>
+      <button class="chat-teaser-x" type="button" aria-label="Dismiss message">×</button>
+      <p>Hi, I'm <b>Ila</b>. Not sure which program fits your team? I can help in a minute.</p>
+    </div>
+
+    <section class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-labelledby="chatTitle" aria-hidden="true" data-lenis-prevent>
+      <header class="chat-head">
+        <span class="chat-ava" aria-hidden="true"><svg viewBox="0 0 62 63"><use href="#il-mark"/></svg><i class="chat-online"></i></span>
+        <div class="chat-id">
+          <h2 id="chatTitle">Ila</h2>
+          <p>Virtual assistant <span class="chat-sep">·</span> <span class="chat-status">Online</span></p>
+        </div>
+        <button class="chat-icon" id="chatReset" type="button" aria-label="Restart conversation" data-cursor="Restart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="chat-icon" id="chatClose" type="button" aria-label="Close chat" data-cursor="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      </header>
+
+      <div class="chat-body" id="chatBody">
+        <figure class="chat-media">
+          <img src="assets/img/glass.webp" alt="" loading="lazy">
+          <span class="chat-media-mark" aria-hidden="true"><svg viewBox="0 0 62 63"><use href="#il-mark"/></svg></span>
+          <figcaption class="mono">Infusions Lab / Assistant</figcaption>
+          <button class="chat-speak" id="chatSpeak" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Speak now</span></button>
+        </figure>
+        <ol class="chat-log" id="chatLog" aria-live="polite"></ol>
+        <div class="chat-quick" id="chatQuick"></div>
+      </div>
+
+      <form class="chat-form" id="chatForm" autocomplete="off">
+        <label class="sr-only" for="chatInput">Type your message</label>
+        <input id="chatInput" type="text" placeholder="Ask about programs, pricing, timing…" maxlength="300">
+        <button class="chat-send" type="submit" aria-label="Send message"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </form>
+      <p class="chat-foot mono">Automated assistant. A real consultant replies within 1 business day.</p>
+    </section>
+
+    <button class="chat-launch" id="chatLaunch" type="button" aria-controls="chatPanel" aria-expanded="false" data-cursor="Chat">
+      <span class="chat-launch-ico" aria-hidden="true">
+        <svg class="ico-mark" viewBox="0 0 62 63"><use href="#il-mark"/></svg>
+        <svg class="ico-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      <span class="chat-launch-txt">Ask Ila</span>
+      <span class="chat-badge" aria-hidden="true">1</span>
+    </button>
+  </div>
+
+  <script src="assets/js/main.js?v=7" defer></script>
+  <script src="assets/js/chat.js?v=7" defer></script>
+  <script type="module" src="assets/js/fx.js?v=7"></script>
+</body>
+</html>
